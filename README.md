@@ -55,6 +55,7 @@ My focus is simple: a website shouldn't just look good, it should *finish the bo
 | **Hotel & hospitality websites** | Direct booking, room showcases and enquiry flows that convert |
 | **Business websites** | Fast, clean sites for local businesses that need enquiries, not brochures |
 | **WhatsApp automation** | Enquiry and order flows that land straight in WhatsApp |
+| **SEO & local SEO** | Helping nearby customers find the business on Google search |
 | **Admin dashboards** | Simple control panels a business can actually run itself |
 | **AI chat interfaces** | Chatbots that answer customer questions automatically |
 | **Rescue & hardening** | Fixing, securing and speeding up existing websites |
