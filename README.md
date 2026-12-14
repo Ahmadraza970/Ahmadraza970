@@ -9,6 +9,7 @@
 Hotel & local-business websites with direct booking and WhatsApp enquiry flows — plus AI chatbots and workflow automation.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Site-E1461C?style=for-the-badge&logo=vercel&logoColor=white)](https://ahmadrazaa.me)
+[![Creatyve](https://img.shields.io/badge/Creatyve-creatyve.tech-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://creatyve.tech)
 [![YouTube](https://img.shields.io/badge/YouTube-@buildbyahmad-E1461C?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@buildbyahmad)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-Chat-E1461C?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/919835685952)
 
@@ -46,6 +47,7 @@ Developer by day, studio by night. I'm a student from Bihar, India, building **A
 My focus is simple: a website shouldn't just look good, it should *finish the booking* — take the enquiry, answer the customer, and bring the business the sale.
 
 - **Portfolio:** [ahmadrazaa.me](https://ahmadrazaa.me)
+- **Agency:** [Creatyve — creatyve.tech](https://creatyve.tech) — website development, SEO & digital services
 - **Certified:** HP LIFE — *Strategic Planning in the AI Age* (HP Foundation, 2026)
 
 ## What I Build
