@@ -2,7 +2,7 @@
 
 # Ahmad Raza
 
-### Freelancer — Ahmad Digital Studio · Web Developer & Designer · Bihar, India
+### Freelancer — Creatyve Digital — Website & SEO · Web Developer & Designer · Bihar, India
 
 ## *Websites that finish the booking.*
 
@@ -42,7 +42,7 @@ Hotel & local-business websites with direct booking and WhatsApp enquiry flows �
 
 ## About
 
-Developer by day, studio by night. I'm a student from Bihar, India, building **Ahmad Digital Studio** alongside my studies — designing and shipping websites and apps that real businesses actually use.
+Developer by day, studio by night. I'm a student from Bihar, India, building **Creatyve Digital — Website & SEO** alongside my studies — designing and shipping websites and apps that real businesses actually use.
 
 My focus is simple: a website shouldn't just look good, it should *finish the booking* — take the enquiry, answer the customer, and bring the business the sale.
 
@@ -182,6 +182,6 @@ See them all on the [portfolio](https://ahmadrazaa.me).
 
 <div align="center">
 
-**Ahmad Digital Studio** — *Websites that finish the booking.*
+**Creatyve Digital — Website & SEO** — *Websites that finish the booking.*
 
 </div>
